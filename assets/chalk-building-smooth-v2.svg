@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" fill="none" aria-hidden="true">
+  <defs>
+    <filter id="chalk" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.065" numOctaves="2" seed="7" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g stroke="#f5f0df" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+    <g opacity=".12" stroke-width="5">
+      <path d="M73 183 220 139 457 169M76 184 78 487 218 452 218 139M218 452 457 488 457 169"/>
+      <path d="M75 280 219 246 456 269M76 375 219 345 456 365"/>
+    </g>
+    <g opacity=".88" stroke-width="2.8" stroke-dasharray="62 .7 26 .55">
+      <path d="M67 181 219 134 461 166"/>
+      <path d="M73 190 220 145 455 175"/>
+      <path d="M77 189 78 483 216 451 218 142"/>
+      <path d="M222 147 220 453 456 488 455 174"/>
+      <path d="M75 283 219 247 455 271M78 376 219 346 455 367"/>
+      <path d="M64 499 219 462 478 503"/>
+    </g>
+    <g opacity=".76" stroke-width="2.4" stroke-dasharray="35 .65 18 .5">
+      <path d="M104 225 141 215 142 265 105 274 104 225ZM161 209 194 200 194 252 161 261 161 209Z"/>
+      <path d="M105 316 143 307 143 357 105 366 105 316ZM161 303 194 295 194 344 161 352 161 303Z"/>
+      <path d="M249 207 317 215 317 259 249 251 249 207ZM351 219 420 228 420 272 351 264 351 219Z"/>
+      <path d="M249 302 317 310 317 352 249 344 249 302ZM351 315 420 324 420 365 351 357 351 315Z"/>
+      <path d="M251 396 303 402 303 463 251 455 251 396ZM373 411 421 417 421 475 373 469 373 411Z"/>
+      <path d="M326 403 356 407 356 470 326 466 326 403Z"/>
+    </g>
+    <g opacity=".52" stroke-width="1.35">
+      <path d="M122 220 122 270M177 205 177 256M123 312 123 361M177 299 177 348"/>
+      <path d="M283 211 283 255M385 223 385 268M283 306 283 348M386 319 386 361"/>
+      <path d="M276 399 276 459M397 414 397 472"/>
+      <path d="M85 196 210 159M230 158 445 184" stroke-dasharray="10 7 23 8"/>
+      <path d="M89 481 204 453M234 455 444 487" stroke-dasharray="27 9 12 7"/>
+    </g>
+  </g>
+</svg>

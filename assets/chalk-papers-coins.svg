@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 600" fill="none" aria-hidden="true">
+  <defs>
+    <filter id="chalk" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.085" numOctaves="3" seed="11" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g stroke="#f5f0df" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+    <!-- The rear sheet is mostly hidden; only its heading and right margin show. -->
+    <g opacity=".22" stroke-width="5">
+      <path d="M217 108 426 127 401 405 351 401M114 180 311 149 356 449 151 483Z"/>
+    </g>
+    <g opacity=".79" stroke-width="3.2" stroke-dasharray="43 1.4 18 1.2">
+      <path d="M217 108 426 127 401 405 351 401M217 108 212 154"/>
+      <path d="M114 180 311 149 356 449 151 483 114 180Z"/>
+    </g>
+    <g opacity=".55" stroke-width="2.2" stroke-dasharray="28 1.2 15 1">
+      <path d="M241 139 395 153M239 160 363 172"/>
+      <path d="M337 216 405 222M341 243 402 249M345 271 399 276M349 299 397 303M353 328 394 332"/>
+    </g>
+    <!-- A restrained underwriting sheet: heading, ruled fields, and totals. -->
+    <g opacity=".74" stroke-width="2.8" stroke-dasharray="31 1.5 13 1">
+      <path d="M143 207 265 188M148 226 289 204"/>
+      <path d="M152 263 304 239M157 290 309 266M161 317 313 293M165 344 317 320"/>
+      <path d="M174 377 323 353M179 405 327 381M183 433 332 409"/>
+      <path d="M193 257 215 335M268 245 289 323" opacity=".64"/>
+      <path d="M176 355 318 332M188 447 335 423" opacity=".7"/>
+    </g>
+    <!-- A small physical house model sits beside the underwriting sheets. -->
+    <g opacity=".82" stroke-width="2.7" stroke-dasharray="35 1.3 15 1">
+      <path d="M420 381 453 339 488 380 488 441 420 441Z"/>
+      <path d="M453 339 482 326 518 366 488 380M488 380 518 366 518 421 488 441"/>
+      <path d="M448 441 448 406 463 406 463 441M427 395 440 395 440 408 427 408Z"/>
+      <path d="M497 391 509 385 509 402 497 408Z"/>
+      <path d="M413 444 488 445 523 423" opacity=".6"/>
+    </g>
+    <!-- Several coin piles and loose coins, drawn with the same dry chalk stroke. -->
+    <g opacity=".78" stroke-width="2.6" stroke-dasharray="38 1.2 14 1">
+      <path d="M358 472 C366 464 389 462 407 466 C423 469 427 476 418 482 C409 488 383 490 367 485 C357 482 353 477 358 472Z"/>
+      <path d="M357 475 358 486 C368 495 398 497 416 488 L421 478M358 486 359 498 C369 507 398 509 418 500 L418 489M360 499 361 510 C374 519 401 518 418 511 L418 500"/>
+      <path d="M422 452 C431 444 455 442 474 447 C490 451 492 459 482 464 C468 471 440 470 427 465 C420 462 418 457 422 452Z"/>
+      <path d="M421 456 423 469 C434 478 465 480 483 469 L487 458M423 469 424 481 C436 490 466 492 484 481 L484 470M424 481 426 493 C438 502 467 504 484 493 L484 482M426 493 427 505 C440 514 467 515 484 504 L484 493"/>
+      <path d="M300 494 C307 488 323 485 337 488 C350 490 356 497 349 502 C341 509 321 510 307 505 C298 503 295 498 300 494Z"/>
+      <path d="M300 496 302 508 C312 516 336 518 350 509 L351 500M303 508 304 519 C316 527 338 528 351 520 L351 509"/>
+      <path d="M463 527 C469 521 486 518 500 521 C514 524 519 531 511 537 C502 543 481 543 468 539 C460 536 458 531 463 527Z"/>
+      <path d="M463 530 465 540 C474 549 500 550 512 540 L514 532"/>
+      <path d="M286 531 C294 525 309 523 321 526 C334 528 339 534 331 539 C322 545 303 545 291 541 C283 538 281 534 286 531Z"/>
+    </g>
+    <g opacity=".34" stroke-width="1.5">
+      <path d="M122 180 151 477M218 112 420 131M430 383 451 350M430 461 C445 468 469 468 480 461"/>
+    </g>
+  </g>
+</svg>
