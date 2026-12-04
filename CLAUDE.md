@@ -3,7 +3,7 @@
 Cap Rate Advisory: Matt Calnan's flat-fee commercial real estate underwriting and deal-analysis practice. Static site + one Vercel serverless function. Canonical operating notes live in the Brain (`Projects/CapRate_Advisory.md`, `Entities/CapRate Advisory.md`); this file covers only the repo.
 
 ## Layout
-- `caprateadvisory-website.html` — the homepage (single file; CSS + JS inline). Served at `/`.
+- `caprateadvisory-website.html` — the homepage. Served at `/`; uses `design.css` and `assets/chalk-papers-coins.svg` for the approved design.
 - `privacy.html`, `terms.html`, `404.html` — built from the homepage's nav/footer/styles. `/privacy`, `/terms`; everything unknown → 404.
 - `form-override.js` (and `public/form-override.js`, keep identical) — replaces the modal form's mailto action with a POST to `/api/contact`; sends the honeypot field `website_url`.
 - `api/contact.js` — Resend handler. Origin/Referer allowlist, honeypot (returns fake success), field validation, best-effort per-IP rate limit (3 / 10 min), HTML-escaped notification to `matt@calnan.co` (subject prefix `Contact Form - caprateadvisory.com:` — an Outlook rule keys on it) and an auto-reply to the sender. Sends from `matt@calnan.co` (calnan.co is the Resend-verified domain; caprateadvisory.com has no Resend domain).

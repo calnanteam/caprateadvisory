@@ -9,11 +9,15 @@
         { "src": "robots.txt", "use": "@vercel/static" },
         { "src": "sitemap.xml", "use": "@vercel/static" },
         { "src": "form-override.js", "use": "@vercel/static" },
+        { "src": "design.css", "use": "@vercel/static" },
+        { "src": "assets/chalk-papers-coins.svg", "use": "@vercel/static" },
         { "src": "api/*.js", "use": "@vercel/node" }
     ],
     "routes": [
         { "src": "/api/(.*)", "dest": "/api/$1.js" },
         { "src": "/form-override.js", "dest": "/form-override.js" },
+        { "src": "/design.css", "dest": "/design.css" },
+        { "src": "/assets/chalk-papers-coins.svg", "dest": "/assets/chalk-papers-coins.svg" },
         { "src": "/og-image.png", "dest": "/og-image.png" },
         { "src": "/robots.txt", "dest": "/robots.txt" },
         { "src": "/sitemap.xml", "dest": "/sitemap.xml" },
