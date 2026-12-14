@@ -70,7 +70,7 @@ module.exports = async function handler(req, res) {
         from: 'Matt Calnan <matt@calnan.co>',
         to: [email],
         subject: 'Thanks for reaching out — Cap Rate Advisory',
-        html: '<p>Hi ' + esc(name.trim()) + ',</p><p>Thanks for getting in touch. I have received your message and will follow up within one business day. If you would rather talk first, book a 15-minute call: <a href="https://calendly.com/calnanreg/caprate-advisory-intro-call">calendly.com/calnanreg/caprate-advisory-intro-call</a></p><p>Matt Calnan, CPA, CMA<br>Cap Rate Advisory<br>matt@caprateadvisory.com</p>'
+        html: '<p>Hi ' + esc(name.trim()) + ',</p><p>Thanks for getting in touch. I have received your message and will follow up within one business day. If you would rather talk first, book a 30-minute scoping call: <a href="https://cal.com/caprate-advisory/30-minute-scoping-call">cal.com/caprate-advisory/30-minute-scoping-call</a></p><p>Matt Calnan, CPA, CMA<br>Cap Rate Advisory<br>matt@caprateadvisory.com</p>'
       })
     });
     return res.status(200).json({ success: true });

@@ -23,7 +23,7 @@
         { "src": "/sitemap.xml", "dest": "/sitemap.xml" },
         { "src": "/privacy(\\.html)?", "dest": "/privacy.html" },
         { "src": "/terms(\\.html)?", "dest": "/terms.html" },
-        { "src": "/book(\\.html)?", "status": 301, "headers": { "Location": "https://calendly.com/calnanreg/caprate-advisory-intro-call" } },
+        { "src": "/book(\\.html)?", "status": 301, "headers": { "Location": "https://cal.com/caprate-advisory/30-minute-scoping-call" } },
         { "src": "/", "dest": "/caprateadvisory-website.html" },
         { "src": "/index\\.html", "status": 301, "headers": { "Location": "/" } },
         { "src": "/(.*)", "dest": "/404.html", "status": 404 }
