@@ -11,6 +11,9 @@
         { "src": "form-override.js", "use": "@vercel/static" },
         { "src": "design.css", "use": "@vercel/static" },
         { "src": "assets/chalk-papers-coins.svg", "use": "@vercel/static" },
+        { "src": "assets/caprate-icon-on-dark.svg", "use": "@vercel/static" },
+        { "src": "assets/caprate-favicon.svg", "use": "@vercel/static" },
+        { "src": "assets/apple-touch-icon.png", "use": "@vercel/static" },
         { "src": "api/*.js", "use": "@vercel/node" }
     ],
     "routes": [
@@ -18,6 +21,9 @@
         { "src": "/form-override.js", "dest": "/form-override.js" },
         { "src": "/design.css", "dest": "/design.css" },
         { "src": "/assets/chalk-papers-coins.svg", "dest": "/assets/chalk-papers-coins.svg" },
+        { "src": "/assets/caprate-icon-on-dark.svg", "dest": "/assets/caprate-icon-on-dark.svg" },
+        { "src": "/assets/caprate-favicon.svg", "dest": "/assets/caprate-favicon.svg" },
+        { "src": "/assets/apple-touch-icon.png", "dest": "/assets/apple-touch-icon.png" },
         { "src": "/og-image.png", "dest": "/og-image.png" },
         { "src": "/robots.txt", "dest": "/robots.txt" },
         { "src": "/sitemap.xml", "dest": "/sitemap.xml" },
